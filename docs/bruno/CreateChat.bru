@@ -1,0 +1,17 @@
+meta {
+  name: CreateChat
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:8080/api/chats
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name":"TestChat 3"
+  }
+}

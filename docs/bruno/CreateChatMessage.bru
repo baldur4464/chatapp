@@ -1,0 +1,18 @@
+meta {
+  name: CreateChatMessage
+  type: http
+  seq: 6
+}
+
+post {
+  url: http://localhost:8080/api/chats/2/messages
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "sender":"Patrick",
+    "content":"Testnachricht"
+  }
+}

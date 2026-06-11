@@ -1,0 +1,11 @@
+meta {
+  name: GetChatMessage
+  type: http
+  seq: 5
+}
+
+get {
+  url: http://localhost:8080/api/chats/1/messages
+  body: none
+  auth: inherit
+}
